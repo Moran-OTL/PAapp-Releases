@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "releaseNotes": "1. 新增 Panabit SaaS 多设备管理模式\n2. 新增系统设置、Web 设置及配置抽屉侧滑优化\n3. 补全策略路由、DNS 管控与 DHCP 配置管理\n4. 新增在线用户详情筛选与网络速率趋势优化\n5. 新增应用内检查更新与一键安装能力",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.1/PAapp-v1.0.1.apk",
-  "sha256": "93106bfdc5743648149c2e14b12f61d7cfd9660b9525963cb551bcab46cda28e",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "releaseNotes": "1. 新增系统用户管理（账号增删改、权限页面配置与在线管理员强踢）\n2. 将系统信息迁入系统维护，并新增系统与特征库升级中心及日志查看\n3. 新增用户详情单条连接手动关闭功能，并优化分段滑块动画\n4. 统一多个界面卡片次要文字颜色与行距",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.2/PAapp-v1.0.2.apk",
+  "sha256": "28b13307c434456dc3e95e33dac57ff849ef6ddc291a3eaeac040ee00d12c750",
   "publishedAt": "2026-12-16",
   "force": false
 }
