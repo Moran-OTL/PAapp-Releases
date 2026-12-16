@@ -5,5 +5,5 @@
   "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.2/PAapp-v1.0.2.apk",
   "sha256": "28b13307c434456dc3e95e33dac57ff849ef6ddc291a3eaeac040ee00d12c750",
   "publishedAt": "2026-12-16",
-  "force": false
+  "force": true
 }
