@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "releaseNotes": "1. 支持多设备（SaaS）模式二次身份认证，并支持切换登录模式\n2. 检查更新确认已是最新版本时，提示文字改为绿色显示\n3. 统一 SaaS 设备列表卡片术语，将“IP / 会话”调整为“用户 / 连接”",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.3/PAapp-v1.0.3.apk",
-  "sha256": "29b3809643e220d9c01c813b8674ef8579bb88c0074be632b5b1765f8fa9ec1a",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "releaseNotes": "1. 修复 SaaS 设备远程通道异常（HTTP 502）时返回按钮无响应的问题，并优化并发重连策略\n2. 升级弹窗、底部抽屉与设置/账号操作区毛玻璃视觉样式",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.4/PAapp-v1.0.4.apk",
+  "sha256": "b7aaf137aed2699375448fe90a6cf46889b337792acfa8974521da779be4b70f",
   "publishedAt": "2026-12-17",
-  "force": false
+  "force": true
 }
