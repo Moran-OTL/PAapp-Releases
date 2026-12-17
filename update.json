@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "releaseNotes": "1. 新增系统用户管理（账号增删改、权限页面配置与在线管理员强踢）\n2. 将系统信息迁入系统维护，并新增系统与特征库升级中心及日志查看\n3. 新增用户详情单条连接手动关闭功能，并优化分段滑块动画\n4. 统一多个界面卡片次要文字颜色与行距",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.2/PAapp-v1.0.2.apk",
-  "sha256": "28b13307c434456dc3e95e33dac57ff849ef6ddc291a3eaeac040ee00d12c750",
-  "publishedAt": "2026-12-16",
-  "force": true
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "releaseNotes": "1. 支持多设备（SaaS）模式二次身份认证，并支持切换登录模式\n2. 检查更新确认已是最新版本时，提示文字改为绿色显示\n3. 统一 SaaS 设备列表卡片术语，将“IP / 会话”调整为“用户 / 连接”",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.3/PAapp-v1.0.3.apk",
+  "sha256": "29b3809643e220d9c01c813b8674ef8579bb88c0074be632b5b1765f8fa9ec1a",
+  "publishedAt": "2026-12-17",
+  "force": false
 }
