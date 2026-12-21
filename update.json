@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "releaseNotes": "1. 修复 SaaS 设备远程通道异常（HTTP 502）时返回按钮无响应的问题，并优化并发重连策略\n2. 升级弹窗、底部抽屉与设置/账号操作区毛玻璃视觉样式",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.4/PAapp-v1.0.4.apk",
-  "sha256": "b7aaf137aed2699375448fe90a6cf46889b337792acfa8974521da779be4b70f",
-  "publishedAt": "2026-12-17",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "releaseNotes": "1. 扩展 Wan 线路管理，支持更多线路类型展示与编辑，并新增分类筛选、搜索和备注显示\n2. 完善线路表单参数校验，优化总览资源卡片显示与接口过滤规则",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.5/PAapp-v1.0.5.apk",
+  "sha256": "74fb317fe54bd02d47f669b9870a56a45648b6d3c1ea413cb7931323dc51ffbf",
+  "publishedAt": "2026-12-21",
   "force": true
 }
