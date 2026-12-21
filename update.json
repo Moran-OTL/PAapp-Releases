@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "releaseNotes": "1. 扩展 Wan 线路管理，支持更多线路类型展示与编辑，并新增分类筛选、搜索和备注显示\n2. 完善线路表单参数校验，优化总览资源卡片显示与接口过滤规则",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.5/PAapp-v1.0.5.apk",
-  "sha256": "74fb317fe54bd02d47f669b9870a56a45648b6d3c1ea413cb7931323dc51ffbf",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "releaseNotes": "1. 新增账号管理功能，支持本地账号、代理账号与用户组的增删改查、筛选搜索、启停用、MAC 解绑及安全组管理\n2. 优化网络线路卡片标题行布局，避免长名称与类型标签挤压状态开关",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.6/PAapp-v1.0.6.apk",
+  "sha256": "c9c3fe1777fc1c9f9fc0d7135665a424f89b3759fb3e5e9cb2889de1507f9884",
   "publishedAt": "2026-12-21",
   "force": true
 }
