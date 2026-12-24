@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "releaseNotes": "1. 新增连接详情弹窗，点击连接卡片可查看完整连接信息及 TTL/MSS/最大包长/重传包统计，并支持分别复制源目地址（IP:端口）与域名\n2. 新增本地离线 IP 归属地库，自动补全连接列表与详情的归属地及云厂商标签，支持在设置页独立检查更新\n3. 支持全网连接不锁定源 IP 搜索，并统一列表触底自动加载规范",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.7/PAapp-v1.0.7.apk",
-  "sha256": "e3f41c4c9691013b01a67c726be4049cef20e7c23f4472535480be0bf449d711",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "releaseNotes": "1. 增强鸿蒙卓易通等兼容环境稳定性，修复列表重复键、边界绘制与系统调用引发的偶发闪退\n2. 新增静默本地崩溃日志记录，异常退出后可在设置或 SaaS 账号抽屉一键复制排查\n3. 优化连接详情弹窗中的协议字段展示样式",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.8/PAapp-v1.0.8.apk",
+  "sha256": "e414269042f6f510b977274971e88b360b3d800394a779afbf77a3af3f349508",
   "publishedAt": "2026-12-24",
-  "force": true
+  "force": false
 }
