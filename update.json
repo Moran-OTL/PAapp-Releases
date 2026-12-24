@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "releaseNotes": "1. 增强鸿蒙卓易通等兼容环境稳定性，修复列表重复键、边界绘制与系统调用引发的偶发闪退\n2. 新增静默本地崩溃日志记录，异常退出后可在设置或 SaaS 账号抽屉一键复制排查\n3. 优化连接详情弹窗中的协议字段展示样式",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.8/PAapp-v1.0.8.apk",
-  "sha256": "e414269042f6f510b977274971e88b360b3d800394a779afbf77a3af3f349508",
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "releaseNotes": "1. 新增首次使用界面引导，覆盖登录、多设备、概览、用户连接、配置和应用等常用操作\n2. 引导支持「不再提示」，并可在设置中「重新查看界面引导」（带二次确认）",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.9/PAapp-v1.0.9.apk",
+  "sha256": "8c1005ced47ebf31d4e22f3cd63ce7950582c09506076ec1d18012724562fa48",
   "publishedAt": "2026-12-24",
   "force": false
 }
