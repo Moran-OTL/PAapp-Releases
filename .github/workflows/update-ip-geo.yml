@@ -1,0 +1,61 @@
+name: Update Offline IP Geo Database
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PAapp-Releases
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build offline IP geo database
+        id: build
+        run: |
+          OLD_SHA=""
+          if [ -f ip_geo.json ]; then
+            OLD_SHA=$(python3 -c 'import json; print(json.load(open("ip_geo.json")).get("sha256", ""))')
+          fi
+          python3 scripts/build_ip_geo.py \
+            --out-dir dist \
+            --manifest-path ip_geo.json \
+            --repo "${{ github.repository }}" \
+            --tag ip-geo-latest
+          NEW_SHA=$(python3 -c 'import json; print(json.load(open("ip_geo.json")).get("sha256", ""))')
+          NEW_DATE=$(python3 -c 'import json; print(json.load(open("ip_geo.json")).get("updatedAt", ""))')
+          echo "changed=$([ "$OLD_SHA" != "$NEW_SHA" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "updated_at=$NEW_DATE" >> "$GITHUB_OUTPUT"
+
+      - name: Upload asset to ip-geo-latest release
+        if: steps.build.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view ip-geo-latest >/dev/null 2>&1; then
+            gh release upload ip-geo-latest dist/ip_geo.bin.gz --clobber
+            gh release edit ip-geo-latest --notes "离线 IP 归属地库更新（${{ steps.build.outputs.updated_at }}，数据来源 metowolf/iplist）"
+          else
+            gh release create ip-geo-latest dist/ip_geo.bin.gz \
+              --title "离线 IP 归属地库" \
+              --notes "离线 IP 归属地库（${{ steps.build.outputs.updated_at }}，数据来源 metowolf/iplist）"
+          fi
+
+      - name: Commit ip_geo.json
+        if: steps.build.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ip_geo.json
+          git commit -m "chore: 更新离线 IP 归属地库（${{ steps.build.outputs.updated_at }}）"
+          git push

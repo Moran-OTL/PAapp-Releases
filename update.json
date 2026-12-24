@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "releaseNotes": "1. 新增账号管理功能，支持本地账号、代理账号与用户组的增删改查、筛选搜索、启停用、MAC 解绑及安全组管理\n2. 优化网络线路卡片标题行布局，避免长名称与类型标签挤压状态开关",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.6/PAapp-v1.0.6.apk",
-  "sha256": "c9c3fe1777fc1c9f9fc0d7135665a424f89b3759fb3e5e9cb2889de1507f9884",
-  "publishedAt": "2026-12-21",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "releaseNotes": "1. 新增连接详情弹窗，点击连接卡片可查看完整连接信息及 TTL/MSS/最大包长/重传包统计，并支持分别复制源目地址（IP:端口）与域名\n2. 新增本地离线 IP 归属地库，自动补全连接列表与详情的归属地及云厂商标签，支持在设置页独立检查更新\n3. 支持全网连接不锁定源 IP 搜索，并统一列表触底自动加载规范",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.7/PAapp-v1.0.7.apk",
+  "sha256": "e3f41c4c9691013b01a67c726be4049cef20e7c23f4472535480be0bf449d711",
+  "publishedAt": "2026-12-24",
   "force": true
 }

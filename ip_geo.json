@@ -1,0 +1,12 @@
+{
+  "version": 20261224,
+  "formatVersion": 1,
+  "updatedAt": "2026-12-24",
+  "downloadUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/ip-geo-latest/ip_geo.bin.gz",
+  "sha256": "1825c4c787e29d31ca30aba950290bb5542a9b6bc7c54c5b1ad24896ec6daf4b",
+  "fileSizeBytes": 1297728,
+  "rawSizeBytes": 2202613,
+  "rangeCount": 214240,
+  "labelCount": 2366,
+  "source": "metowolf/iplist"
+}
