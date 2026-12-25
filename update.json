@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "releaseNotes": "1. 新增首次使用界面引导，覆盖登录、多设备、概览、用户连接、配置和应用等常用操作\n2. 引导支持「不再提示」，并可在设置中「重新查看界面引导」（带二次确认）",
-  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.9/PAapp-v1.0.9.apk",
-  "sha256": "8c1005ced47ebf31d4e22f3cd63ce7950582c09506076ec1d18012724562fa48",
-  "publishedAt": "2026-12-24",
-  "force": false
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "releaseNotes": "1. 修复 Android 8–14 打开内置应用证书校验失败白屏，以及配置抽屉被底栏遮挡等问题\n2. 增强登录与云平台（SaaS）稳定性：新增服务器换证后重新信任入口，修复并发重登、跨企业状态残留与二次验证隐患\n3. 强化配置安全：删除群组/用户组前明示受影响策略或账号数，修复策略路由中文备注乱码、端口段与掩码校验，拦截易损坏列表的特殊字符\n4. 修复系统维护权限误判、自改密码丢备注、在线用户排序卡死与触底翻页失效，优化历史流量图排版与连接筛选\n5. 统一中文错误提示，优化应用自更新校验、取消下载响应、离线 IP 库原子更新及弹窗/下拉菜单体验",
+  "apkUrl": "https://github.com/Moran-OTL/PAapp-Releases/releases/download/v1.0.10/PAapp-v1.0.10.apk",
+  "sha256": "7468733b34925ad7a22834dad16981c8969454e76248603bdcea3ce91f57745f",
+  "publishedAt": "2026-12-25",
+  "force": true
 }
